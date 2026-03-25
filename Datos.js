@@ -23,15 +23,16 @@ console.log(typeof indefinido);
 //Datos complejos: Array - Objeto 
 
 let persona ={
-    nombre:"Sofia",
-    edad: 19
+    nombre:"Jisell",
+    edad: 18
 }
 
-let hobbies =["pintar","dibujar","ir a cine"];
+let hobbies =["Jugar voley","dibujar","dormir"];
 
 console.log(typeof persona);
 console.log(typeof hobbies);
-// el array y el objeto son de tipo Object, es decir que los arraylist tambien son objectos
+
+// el array y el objeto son de tipo Object, los arraylist tambien son objectos
 
 
 
